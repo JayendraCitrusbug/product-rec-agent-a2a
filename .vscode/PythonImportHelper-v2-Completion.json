@@ -1,0 +1,576 @@
+[
+    {
+        "label": "uuid",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "uuid",
+        "description": "uuid",
+        "detail": "uuid",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Agent",
+        "importPath": "agents",
+        "description": "agents",
+        "isExtraImport": true,
+        "detail": "agents",
+        "documentation": {}
+    },
+    {
+        "label": "Runner",
+        "importPath": "agents",
+        "description": "agents",
+        "isExtraImport": true,
+        "detail": "agents",
+        "documentation": {}
+    },
+    {
+        "label": "SQLiteSession",
+        "importPath": "agents",
+        "description": "agents",
+        "isExtraImport": true,
+        "detail": "agents",
+        "documentation": {}
+    },
+    {
+        "label": "Agent",
+        "importPath": "agents",
+        "description": "agents",
+        "isExtraImport": true,
+        "detail": "agents",
+        "documentation": {}
+    },
+    {
+        "label": "Agent",
+        "importPath": "agents",
+        "description": "agents",
+        "isExtraImport": true,
+        "detail": "agents",
+        "documentation": {}
+    },
+    {
+        "label": "function_tool",
+        "importPath": "agents",
+        "description": "agents",
+        "isExtraImport": true,
+        "detail": "agents",
+        "documentation": {}
+    },
+    {
+        "label": "Agent",
+        "importPath": "agents",
+        "description": "agents",
+        "isExtraImport": true,
+        "detail": "agents",
+        "documentation": {}
+    },
+    {
+        "label": "Agent",
+        "importPath": "agents",
+        "description": "agents",
+        "isExtraImport": true,
+        "detail": "agents",
+        "documentation": {}
+    },
+    {
+        "label": "Agent",
+        "importPath": "agents",
+        "description": "agents",
+        "isExtraImport": true,
+        "detail": "agents",
+        "documentation": {}
+    },
+    {
+        "label": "function_tool",
+        "importPath": "agents",
+        "description": "agents",
+        "isExtraImport": true,
+        "detail": "agents",
+        "documentation": {}
+    },
+    {
+        "label": "Agent",
+        "importPath": "agents",
+        "description": "agents",
+        "isExtraImport": true,
+        "detail": "agents",
+        "documentation": {}
+    },
+    {
+        "label": "function_tool",
+        "importPath": "agents",
+        "description": "agents",
+        "isExtraImport": true,
+        "detail": "agents",
+        "documentation": {}
+    },
+    {
+        "label": "Agent",
+        "importPath": "agents",
+        "description": "agents",
+        "isExtraImport": true,
+        "detail": "agents",
+        "documentation": {}
+    },
+    {
+        "label": "function_tool",
+        "importPath": "agents",
+        "description": "agents",
+        "isExtraImport": true,
+        "detail": "agents",
+        "documentation": {}
+    },
+    {
+        "label": "get_settings",
+        "importPath": "infrastructure.settings",
+        "description": "infrastructure.settings",
+        "isExtraImport": true,
+        "detail": "infrastructure.settings",
+        "documentation": {}
+    },
+    {
+        "label": "create_error_response",
+        "importPath": "infrastructure.response_handler",
+        "description": "infrastructure.response_handler",
+        "isExtraImport": true,
+        "detail": "infrastructure.response_handler",
+        "documentation": {}
+    },
+    {
+        "label": "create_success_response",
+        "importPath": "infrastructure.response_handler",
+        "description": "infrastructure.response_handler",
+        "isExtraImport": true,
+        "detail": "infrastructure.response_handler",
+        "documentation": {}
+    },
+    {
+        "label": "follow_up_agent",
+        "importPath": "infrastructure.utils.agents.follow_up_agent",
+        "description": "infrastructure.utils.agents.follow_up_agent",
+        "isExtraImport": true,
+        "detail": "infrastructure.utils.agents.follow_up_agent",
+        "documentation": {}
+    },
+    {
+        "label": "follow_up_agent",
+        "importPath": "infrastructure.utils.agents.follow_up_agent",
+        "description": "infrastructure.utils.agents.follow_up_agent",
+        "isExtraImport": true,
+        "detail": "infrastructure.utils.agents.follow_up_agent",
+        "documentation": {}
+    },
+    {
+        "label": "fetch_quiz_questions_by_category",
+        "importPath": "infrastructure.utils.agents.follow_up_agent",
+        "description": "infrastructure.utils.agents.follow_up_agent",
+        "isExtraImport": true,
+        "detail": "infrastructure.utils.agents.follow_up_agent",
+        "documentation": {}
+    },
+    {
+        "label": "global_product_recommendation_agent",
+        "importPath": "infrastructure.utils.agents.global_product_recommendation_agent",
+        "description": "infrastructure.utils.agents.global_product_recommendation_agent",
+        "isExtraImport": true,
+        "detail": "infrastructure.utils.agents.global_product_recommendation_agent",
+        "documentation": {}
+    },
+    {
+        "label": "global_product_recommendation_agent",
+        "importPath": "infrastructure.utils.agents.global_product_recommendation_agent",
+        "description": "infrastructure.utils.agents.global_product_recommendation_agent",
+        "isExtraImport": true,
+        "detail": "infrastructure.utils.agents.global_product_recommendation_agent",
+        "documentation": {}
+    },
+    {
+        "label": "global_product_recommendation_agent",
+        "importPath": "infrastructure.utils.agents.global_product_recommendation_agent",
+        "description": "infrastructure.utils.agents.global_product_recommendation_agent",
+        "isExtraImport": true,
+        "detail": "infrastructure.utils.agents.global_product_recommendation_agent",
+        "documentation": {}
+    },
+    {
+        "label": "orchestration_agent",
+        "importPath": "infrastructure.utils.agents.orchestration_agent",
+        "description": "infrastructure.utils.agents.orchestration_agent",
+        "isExtraImport": true,
+        "detail": "infrastructure.utils.agents.orchestration_agent",
+        "documentation": {}
+    },
+    {
+        "label": "product_queries_agent",
+        "importPath": "infrastructure.utils.agents.product_queries_agent",
+        "description": "infrastructure.utils.agents.product_queries_agent",
+        "isExtraImport": true,
+        "detail": "infrastructure.utils.agents.product_queries_agent",
+        "documentation": {}
+    },
+    {
+        "label": "product_queries_agent",
+        "importPath": "infrastructure.utils.agents.product_queries_agent",
+        "description": "infrastructure.utils.agents.product_queries_agent",
+        "isExtraImport": true,
+        "detail": "infrastructure.utils.agents.product_queries_agent",
+        "documentation": {}
+    },
+    {
+        "label": "product_queries_agent",
+        "importPath": "infrastructure.utils.agents.product_queries_agent",
+        "description": "infrastructure.utils.agents.product_queries_agent",
+        "isExtraImport": true,
+        "detail": "infrastructure.utils.agents.product_queries_agent",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "rpds",
+        "description": "rpds",
+        "isExtraImport": true,
+        "detail": "rpds",
+        "documentation": {}
+    },
+    {
+        "label": "get_db",
+        "importPath": "infrastructure.db.database",
+        "description": "infrastructure.db.database",
+        "isExtraImport": true,
+        "detail": "infrastructure.db.database",
+        "documentation": {}
+    },
+    {
+        "label": "get_db",
+        "importPath": "infrastructure.db.database",
+        "description": "infrastructure.db.database",
+        "isExtraImport": true,
+        "detail": "infrastructure.db.database",
+        "documentation": {}
+    },
+    {
+        "label": "get_db",
+        "importPath": "infrastructure.db.database",
+        "description": "infrastructure.db.database",
+        "isExtraImport": true,
+        "detail": "infrastructure.db.database",
+        "documentation": {}
+    },
+    {
+        "label": "QueryService",
+        "importPath": "api.query.application.query_service",
+        "description": "api.query.application.query_service",
+        "isExtraImport": true,
+        "detail": "api.query.application.query_service",
+        "documentation": {}
+    },
+    {
+        "label": "QueryService",
+        "importPath": "api.query.application.query_service",
+        "description": "api.query.application.query_service",
+        "isExtraImport": true,
+        "detail": "api.query.application.query_service",
+        "documentation": {}
+    },
+    {
+        "label": "QueryService",
+        "importPath": "api.query.application.query_service",
+        "description": "api.query.application.query_service",
+        "isExtraImport": true,
+        "detail": "api.query.application.query_service",
+        "documentation": {}
+    },
+    {
+        "label": "ProductAgentContext",
+        "importPath": "schemas.query_schema",
+        "description": "schemas.query_schema",
+        "isExtraImport": true,
+        "detail": "schemas.query_schema",
+        "documentation": {}
+    },
+    {
+        "label": "ProductAgentContext",
+        "importPath": "schemas.query_schema",
+        "description": "schemas.query_schema",
+        "isExtraImport": true,
+        "detail": "schemas.query_schema",
+        "documentation": {}
+    },
+    {
+        "label": "ProductAgentContext",
+        "importPath": "schemas.query_schema",
+        "description": "schemas.query_schema",
+        "isExtraImport": true,
+        "detail": "schemas.query_schema",
+        "documentation": {}
+    },
+    {
+        "label": "ProductAgentContext",
+        "importPath": "schemas.query_schema",
+        "description": "schemas.query_schema",
+        "isExtraImport": true,
+        "detail": "schemas.query_schema",
+        "documentation": {}
+    },
+    {
+        "label": "ProductAgentContext",
+        "importPath": "schemas.query_schema",
+        "description": "schemas.query_schema",
+        "isExtraImport": true,
+        "detail": "schemas.query_schema",
+        "documentation": {}
+    },
+    {
+        "label": "PriceRange",
+        "importPath": "schemas.query_schema",
+        "description": "schemas.query_schema",
+        "isExtraImport": true,
+        "detail": "schemas.query_schema",
+        "documentation": {}
+    },
+    {
+        "label": "product_recommendation_from_db_agent",
+        "importPath": "infrastructure.utils.agents.product_recommendation_from_database_agent",
+        "description": "infrastructure.utils.agents.product_recommendation_from_database_agent",
+        "isExtraImport": true,
+        "detail": "infrastructure.utils.agents.product_recommendation_from_database_agent",
+        "documentation": {}
+    },
+    {
+        "label": "product_recommendation_from_db_agent",
+        "importPath": "infrastructure.utils.agents.product_recommendation_from_database_agent",
+        "description": "infrastructure.utils.agents.product_recommendation_from_database_agent",
+        "isExtraImport": true,
+        "detail": "infrastructure.utils.agents.product_recommendation_from_database_agent",
+        "documentation": {}
+    },
+    {
+        "label": "RECOMMENDED_PROMPT_PREFIX",
+        "importPath": "agents.extensions.handoff_prompt",
+        "description": "agents.extensions.handoff_prompt",
+        "isExtraImport": true,
+        "detail": "agents.extensions.handoff_prompt",
+        "documentation": {}
+    },
+    {
+        "label": "RECOMMENDED_PROMPT_PREFIX",
+        "importPath": "agents.extensions.handoff_prompt",
+        "description": "agents.extensions.handoff_prompt",
+        "isExtraImport": true,
+        "detail": "agents.extensions.handoff_prompt",
+        "documentation": {}
+    },
+    {
+        "label": "RECOMMENDED_PROMPT_PREFIX",
+        "importPath": "agents.extensions.handoff_prompt",
+        "description": "agents.extensions.handoff_prompt",
+        "isExtraImport": true,
+        "detail": "agents.extensions.handoff_prompt",
+        "documentation": {}
+    },
+    {
+        "label": "RECOMMENDED_PROMPT_PREFIX",
+        "importPath": "agents.extensions.handoff_prompt",
+        "description": "agents.extensions.handoff_prompt",
+        "isExtraImport": true,
+        "detail": "agents.extensions.handoff_prompt",
+        "documentation": {}
+    },
+    {
+        "label": "RECOMMENDED_PROMPT_PREFIX",
+        "importPath": "agents.extensions.handoff_prompt",
+        "description": "agents.extensions.handoff_prompt",
+        "isExtraImport": true,
+        "detail": "agents.extensions.handoff_prompt",
+        "documentation": {}
+    },
+    {
+        "label": "global_product_recommendation_agent",
+        "importPath": "infrastructure.utils.agents",
+        "description": "infrastructure.utils.agents",
+        "isExtraImport": true,
+        "detail": "infrastructure.utils.agents",
+        "documentation": {}
+    },
+    {
+        "label": "ModelCatalog",
+        "importPath": "api.query.domain.models",
+        "description": "api.query.domain.models",
+        "isExtraImport": true,
+        "detail": "api.query.domain.models",
+        "documentation": {}
+    },
+    {
+        "label": "ProductCatalog",
+        "importPath": "api.query.domain.models",
+        "description": "api.query.domain.models",
+        "isExtraImport": true,
+        "detail": "api.query.domain.models",
+        "documentation": {}
+    },
+    {
+        "label": "TechnicalAspectValue",
+        "importPath": "api.query.domain.models",
+        "description": "api.query.domain.models",
+        "isExtraImport": true,
+        "detail": "api.query.domain.models",
+        "documentation": {}
+    },
+    {
+        "label": "AgentManager",
+        "kind": 6,
+        "importPath": "agents.agent_manager",
+        "description": "agents.agent_manager",
+        "peekOfCode": "class AgentManager:\n    \"\"\"\n    Manager class for coordinating A2A agent communication.\n    \"\"\"\n    def __init__(self):\n        self.settings = get_settings()\n        self.orchestration_agent = orchestration_agent\n        self.active_sessions: Dict[str, SQLiteSession] = {}\n        # Register all agents for health checks\n        self.agents = {",
+        "detail": "agents.agent_manager",
+        "documentation": {}
+    },
+    {
+        "label": "agent_manager",
+        "kind": 5,
+        "importPath": "agents.agent_manager",
+        "description": "agents.agent_manager",
+        "peekOfCode": "agent_manager = AgentManager()",
+        "detail": "agents.agent_manager",
+        "documentation": {}
+    },
+    {
+        "label": "fetch_quiz_questions_by_category",
+        "kind": 2,
+        "importPath": "agents.follow_up_agent",
+        "description": "agents.follow_up_agent",
+        "peekOfCode": "def fetch_quiz_questions_by_category(category_id: int)->str:\n    try:\n        db = next(get_db())\n        query_service = QueryService(db)\n        question= query_service.get_quiz_question(category_id)\n        print (\"------------------------------------\",question)\n        return question\n    except Exception as e:\n        print(f\"Error fetching quiz questions tool: {e}\")\n        return []",
+        "detail": "agents.follow_up_agent",
+        "documentation": {}
+    },
+    {
+        "label": "follow_up_agent",
+        "kind": 5,
+        "importPath": "agents.follow_up_agent",
+        "description": "agents.follow_up_agent",
+        "peekOfCode": "follow_up_agent = Agent[ProductAgentContext](\n    name=\"FollowUpAgent\",\n    handoff_description=\"Collects missing details for queries and ask follow-up question for context if need\",\n    instructions=\"\",\n    handoffs=[\n        product_queries_agent,\n        product_recommendation_from_db_agent,\n        global_product_recommendation_agent\n    ]\n)",
+        "detail": "agents.follow_up_agent",
+        "documentation": {}
+    },
+    {
+        "label": "global_product_recommendation_agent",
+        "kind": 5,
+        "importPath": "agents.global_product_recommendation_agent",
+        "description": "agents.global_product_recommendation_agent",
+        "peekOfCode": "global_product_recommendation_agent = Agent[ProductAgentContext](\n    name=\"GlobalProductRecommendationAgent\",\n    handoff_description=\"Suggests best options when no category match is found\",\n)",
+        "detail": "agents.global_product_recommendation_agent",
+        "documentation": {}
+    },
+    {
+        "label": "fetch_categories",
+        "kind": 2,
+        "importPath": "agents.orchestration_agent",
+        "description": "agents.orchestration_agent",
+        "peekOfCode": "def fetch_categories() -> list[dict]:\n    try:\n        db = next(get_db())\n        query_service = QueryService(db)\n        categories = query_service.get_all_categories()\n        return [{\"id\": cat.id, \"name\": cat.name} for cat in categories]\n    except Exception:\n        return []\n    finally:\n        db.close()",
+        "detail": "agents.orchestration_agent",
+        "documentation": {}
+    },
+    {
+        "label": "orchestration_agent",
+        "kind": 5,
+        "importPath": "agents.orchestration_agent",
+        "description": "agents.orchestration_agent",
+        "peekOfCode": "orchestration_agent = Agent[ProductAgentContext](\n    name=\"TriageAgent\",\n    handoff_description=\"\",\n    tools=[fetch_categories,fetch_quiz_questions_by_category,follow_up_agent.as_tool(tool_name='FollowUpAgent',tool_description='Collects missing details for queries and ask follow-up question for contextif need')],\n    handoffs=[\n        product_queries_agent,\n        product_recommendation_from_db_agent,\n        global_product_recommendation_agent\n    ]\n)",
+        "detail": "agents.orchestration_agent",
+        "documentation": {}
+    },
+    {
+        "label": "get_comparison_guidance",
+        "kind": 2,
+        "importPath": "agents.product_queries_agent",
+        "description": "agents.product_queries_agent",
+        "peekOfCode": "def get_comparison_guidance(product_type: str) -> str:\n    \"\"\"\n    Get guidance on how to compare products in a category.\n    Args:\n        product_type: Type of product to compare\n    Returns:\n        Comparison guidance\n    \"\"\"\n    try:\n        guidance = (",
+        "detail": "agents.product_queries_agent",
+        "documentation": {}
+    },
+    {
+        "label": "get_research_tips",
+        "kind": 2,
+        "importPath": "agents.product_queries_agent",
+        "description": "agents.product_queries_agent",
+        "peekOfCode": "def get_research_tips() -> str:\n    \"\"\"\n    Get tips for researching products.\n    Returns:\n        Research tips and guidance\n    \"\"\"\n    try:\n        tips = (\n            \"**Product Research Tips:**\\n\\n\"\n            \"**1. Define Your Needs**\\n\"",
+        "detail": "agents.product_queries_agent",
+        "documentation": {}
+    },
+    {
+        "label": "get_troubleshooting_guidance",
+        "kind": 2,
+        "importPath": "agents.product_queries_agent",
+        "description": "agents.product_queries_agent",
+        "peekOfCode": "def get_troubleshooting_guidance(product_type: str, issue_description: str) -> str:\n    \"\"\"\n    Get troubleshooting guidance for product issues.\n    Args:\n        product_type: Type of product having issues\n        issue_description: Description of the problem\n    Returns:\n        Troubleshooting guidance\n    \"\"\"\n    try:",
+        "detail": "agents.product_queries_agent",
+        "documentation": {}
+    },
+    {
+        "label": "product_queries_agent",
+        "kind": 5,
+        "importPath": "agents.product_queries_agent",
+        "description": "agents.product_queries_agent",
+        "peekOfCode": "product_queries_agent = Agent[ProductAgentContext](\n    name=\"ProductQueriesAgent\",\n    handoff_description=\"Handles comparison/feature/guidance/issue/fix questions\",\n    instructions=\"\",\n    tools=[get_comparison_guidance, get_research_tips, get_troubleshooting_guidance]\n)",
+        "detail": "agents.product_queries_agent",
+        "documentation": {}
+    },
+    {
+        "label": "fetch_products_by_category",
+        "kind": 2,
+        "importPath": "agents.product_recommendation_from_database_agent",
+        "description": "agents.product_recommendation_from_database_agent",
+        "peekOfCode": "def fetch_products_by_category(\n    category_id: int,\n    price_range: Optional[PriceRange] = None,\n    keywords: Optional[List[str]] = None,\n) -> List[dict]:\n    try:\n        db = next(get_db())\n        query_service = QueryService(db)\n        return query_service.get_products_by_category(\n            category_id=category_id,",
+        "detail": "agents.product_recommendation_from_database_agent",
+        "documentation": {}
+    },
+    {
+        "label": "product_recommendation_from_db_agent",
+        "kind": 5,
+        "importPath": "agents.product_recommendation_from_database_agent",
+        "description": "agents.product_recommendation_from_database_agent",
+        "peekOfCode": "product_recommendation_from_db_agent = Agent[ProductAgentContext](\n    name=\"ProductRecommendationFromDB\",\n    handoff_description=\"\",\n    tools=[fetch_products_by_category],\n    handoffs=[global_product_recommendation_agent]\n)",
+        "detail": "agents.product_recommendation_from_database_agent",
+        "documentation": {}
+    }
+]
